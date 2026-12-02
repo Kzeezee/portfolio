@@ -1,10 +1,10 @@
-- role: 'Technical Support Engineer'
+- role: 'Technical Support Engineer Intern (Developer Platform)'
   company: 'Cloudflare'
   period: 'Aug 2026 - Nov 2026'
-  description: 'CSUP Developer Platform Team.'
+  description: "Resolving customers' production issues across DevPlatform and building internal tools."
   tech: ['Cloudflare', 'Jira', 'Troubleshooting', 'Networking']
 
-- role: 'Software Engineer (AI & Predictive Systems)'
+- role: 'Software Engineer Intern (AI & Predictive Maintenance)'
   company: 'Treeva'
   period: 'May 2026 - Aug 2026'
   description: 'Working on software systems for maintaining renewable power systems.'
@@ -12,17 +12,17 @@
 
 - role: 'Technology & GDG Director'
   company: 'Singapore Management University'
-  period: 'Sep 2025 - Present'
+  period: 'Sep 2025 - Aug 2026'
   description: 'Leading technical workshops and developing internal software tools to grow the campus developer community.'
   tech: ['Leadership', 'Community Building', 'Public Speaking', 'Software Architecture']
 
-- role: 'AI Software Engineer'
+- role: 'AI Software Engineer Intern'
   company: 'MikoMiko.ai'
   period: 'Dec 2025 - Apr 2026'
   description: 'Architecting a GenAI SaaS platform for real-time image generation and community interaction using Next.js and diffusion models.'
   tech: ['Next.js', 'Firebase', 'Python', 'Diffusion Models', 'ETL']
 
-- role: 'Full Stack Developer'
+- role: 'Full Stack Developer Intern'
   company: 'mathilda'
   period: 'Mar 2021 - Aug 2021'
   description: 'Engineered backend REST APIs and integrated ML-based candidate recommendation systems for an HR management platform.'
