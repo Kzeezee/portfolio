@@ -5,13 +5,15 @@ bio:
 
 skills:
   - category: 'Languages'
-    items: ['TypeScript', 'Python', 'Java', 'Rust', 'C/C++', 'SQL']
-  - category: 'Frontend'
-    items: ['React', 'Next.js', 'Svelte', 'TailwindCSS', 'Shadcn']
-  - category: 'Backend'
-    items: ['Node.js', 'Express', 'Spring Boot', 'PostgreSQL', 'Firebase']
-  - category: 'Infrastructure'
-    items: ['AWS', 'Docker', 'Linux', 'Git']
+    items: ['TypeScript', 'Python', 'Go', 'Java', 'Rust', 'C/C++', 'SQL']
+  - category: 'Frameworks'
+    items: ['React', 'Next.js', 'Svelte', 'Node.js', 'FastAPI', 'Spring Boot', 'LangChain', 'Tailwind']
+  - category: 'Cloud & DevOps'
+    items: ['Cloudflare Workers', 'AWS', 'Terraform', 'GitHub Actions', 'Docker']
+  - category: 'Data & Tools'
+    items: ['PostgreSQL', 'Redis', 'Firebase', 'Git', 'Grafana', 'Kibana', 'Linux']
+  - category: 'Certifications'
+    items: ['AWS Solutions Architect – Associate', 'JLPT N4']
 
 focuses:
   - 'full stack'

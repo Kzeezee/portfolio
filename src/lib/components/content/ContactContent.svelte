@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { fly } from 'svelte/transition';
 	import { quintOut } from 'svelte/easing';
-	import contacts from '$lib/content/contact.yaml';
+	import contacts from '#lib/content/contact.yaml';
 
 	type ContactEntry = { label: string; href: string; handle: string; icon: string };
 	const items = contacts as ContactEntry[];

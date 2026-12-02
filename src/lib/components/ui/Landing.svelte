@@ -3,16 +3,16 @@
 	import { fly } from 'svelte/transition';
 	import { quintOut } from 'svelte/easing';
 	import { goto } from '$app/navigation';
-	import { base } from '$app/paths';
-	import AboutContent from '$lib/components/content/AboutContent.svelte';
-	import ContactContent from '$lib/components/content/ContactContent.svelte';
-	import ExperienceContent from '$lib/components/content/ExperienceContent.svelte';
-	import ProjectsContent from '$lib/components/content/ProjectsContent.svelte';
-	import FileTree from '$lib/components/ui/FileTree.svelte';
-	import { ScrollArea } from '$lib/components/ui/scroll-area/index.js';
-	import type { FileNode } from '$lib/types/file-tree.types';
-	import lastUpdated from '$lib/content/last_updated.yaml';
-	import { terminalState } from '$lib/stores/terminal.svelte';
+	import { resolve } from '$app/paths';
+	import AboutContent from '#lib/components/content/AboutContent.svelte';
+	import ContactContent from '#lib/components/content/ContactContent.svelte';
+	import ExperienceContent from '#lib/components/content/ExperienceContent.svelte';
+	import ProjectsContent from '#lib/components/content/ProjectsContent.svelte';
+	import FileTree from '#lib/components/ui/FileTree.svelte';
+	import { ScrollArea } from '#lib/components/ui/scroll-area/index.js';
+	import type { FileNode } from '#lib/types/file-tree.types.js';
+	import lastUpdated from '#lib/content/last_updated.yaml';
+	import { terminalState } from '#lib/stores/terminal.svelte.js';
 
 	type TerminalFileId = 'about' | 'experience' | 'projects' | 'contact';
 
@@ -140,10 +140,10 @@
 
 	function handleFileClick(id: string) {
 		if (id === activeFile) {
-			goto(base || '/');
+			goto(resolve('/'));
 			return;
 		}
-		goto(`${base}/${id}`);
+		goto(resolve('/[file]', { file: id }));
 	}
 </script>
 
@@ -204,7 +204,7 @@
 							nodes={FILE_TREE_ROOT}
 							{activeFile}
 							onFileClick={handleFileClick}
-							getFileHref={(id) => `${base}/${id}`}
+							getFileHref={(id) => resolve('/[file]', { file: id })}
 							autoExpand
 						/>
 					</div>

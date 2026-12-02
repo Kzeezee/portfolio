@@ -1,9 +1,9 @@
-declare module '$lib/content/last_updated.yaml' {
+declare module '#lib/content/last_updated.yaml' {
 	const value: Record<string, string>;
 	export default value;
 }
 
-declare module '$lib/content/experience.yaml' {
+declare module '#lib/content/experience.yaml' {
 	const value: Array<{
 		role: string;
 		company: string;
@@ -14,7 +14,7 @@ declare module '$lib/content/experience.yaml' {
 	export default value;
 }
 
-declare module '$lib/content/about.yaml' {
+declare module '#lib/content/about.yaml' {
 	interface SkillCategory {
 		category: string;
 		items: string[];
@@ -25,6 +25,7 @@ declare module '$lib/content/about.yaml' {
 	}
 	const value: {
 		bio: string[];
+		focuses: string[];
 		skills: SkillCategory[];
 		interests: Interest[];
 	};

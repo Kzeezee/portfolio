@@ -1,14 +1,15 @@
 <script lang="ts">
 	import { ArrowUpRight } from '@lucide/svelte';
-	import { base } from '$app/paths';
-	import rawProjects from '$lib/content/projects.yaml';
+	import { asset } from '$app/paths';
+	import type { AssetPath } from '$app/types';
+	import rawProjects from '#lib/content/projects.yaml';
 
 	interface Project {
 		title: string;
 		description: string;
 		year: string;
 		link: string;
-		image: string;
+		image: AssetPath;
 	}
 
 	const projects = rawProjects as Project[];
@@ -89,7 +90,7 @@
 	<div class="bg-secondary relative h-[180px] w-[280px] overflow-hidden rounded-xl">
 		{#each projects as project, index}
 			<img
-				src="{base}{project.image}"
+				src={asset(project.image)}
 				alt={project.title}
 				class="absolute inset-0 h-full w-full object-cover transition-all duration-500 ease-out"
 				style="

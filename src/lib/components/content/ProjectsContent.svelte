@@ -1,5 +1,5 @@
 <script lang="ts">
-	import ProjectShowcase from '$lib/components/ui/ProjectShowcase.svelte';
+	import ProjectShowcase from '#lib/components/ui/ProjectShowcase.svelte';
 </script>
 
 <section class="flex w-full flex-col gap-6">

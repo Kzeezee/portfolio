@@ -2,7 +2,7 @@
 	import { fly } from 'svelte/transition';
 	import { quintOut } from 'svelte/easing';
 	import BadgeAnimatedBorder from '../ui/BadgeAnimatedBorder.svelte';
-	import experiences from '$lib/content/experience.yaml';
+	import experiences from '#lib/content/experience.yaml';
 </script>
 
 <section class="max-w-2xl">

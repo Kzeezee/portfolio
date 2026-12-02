@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { Sun, Moon } from '@lucide/svelte';
-	import { themeStore } from '$lib/stores/theme.svelte';
+	import { themeStore } from '#lib/stores/theme.svelte.js';
 	import { flushSync } from 'svelte';
-	import { cn } from '$lib/utils';
+	import { cn } from '#lib/utils.js';
 	import type { HTMLButtonAttributes } from 'svelte/elements';
 
 	let {

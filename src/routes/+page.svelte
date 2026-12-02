@@ -1,5 +1,5 @@
 <script lang="ts">
-	import TerminalIntro from '$lib/components/ui/Landing.svelte';
+	import TerminalIntro from '#lib/components/ui/Landing.svelte';
 </script>
 
 <svelte:head>
