@@ -10,7 +10,7 @@
 	/>
 
 	<!-- Canonical -->
-	<link rel="canonical" href="https://kzeezee.github.io/portfolio" />
+	<link rel="canonical" href="https://kzeezee.com" />
 
 	<!-- Open Graph -->
 	<meta property="og:title" content="Oliver Goh | Portfolio" />
@@ -18,9 +18,9 @@
 		property="og:description"
 		content="Oliver Goh — CS student at SMU and software engineer. Building software worth building."
 	/>
-	<meta property="og:url" content="https://kzeezee.github.io/portfolio" />
+	<meta property="og:url" content="https://kzeezee.com" />
 	<meta property="og:type" content="website" />
-	<meta property="og:image" content="https://kzeezee.github.io/portfolio/images/profile.webp" />
+	<meta property="og:image" content="https://kzeezee.com/images/profile.webp" />
 	<meta property="og:image:alt" content="Oliver Goh" />
 	<meta property="og:site_name" content="Oliver Goh | Portfolio" />
 
@@ -31,15 +31,15 @@
 		name="twitter:description"
 		content="Oliver Goh — CS student at SMU and software engineer. Building software worth building."
 	/>
-	<meta name="twitter:image" content="https://kzeezee.github.io/portfolio/images/profile.webp" />
+	<meta name="twitter:image" content="https://kzeezee.com/images/profile.webp" />
 
 	<!-- Structured data -->
 	{@html `<script type="application/ld+json">${JSON.stringify({
 		'@context': 'https://schema.org',
 		'@type': 'Person',
 		name: 'Oliver Goh',
-		url: 'https://kzeezee.github.io/portfolio',
-		image: 'https://kzeezee.github.io/portfolio/images/profile.webp',
+		url: 'https://kzeezee.com',
+		image: 'https://kzeezee.com/images/profile.webp',
 		sameAs: ['https://github.com/Kzeezee', 'https://www.linkedin.com/in/kzeezee-dev/'],
 		email: 'gxy.oliver@gmail.com',
 		alumniOf: { '@type': 'CollegeOrUniversity', name: 'Singapore Management University' },

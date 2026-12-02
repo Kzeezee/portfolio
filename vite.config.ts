@@ -11,9 +11,6 @@ export default defineConfig({
 		tailwindcss(),
 		sveltekit({
 			adapter: adapter(),
-			paths: {
-				base: process.env.NODE_ENV === 'production' ? '/portfolio' : ''
-			},
 			preprocess: [mdsvex()],
 			extensions: ['.svelte', '.svx']
 		})
